@@ -1,0 +1,45 @@
+logs/
+work/
+pretrained_models/
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Logs
+logs/
+*.log
+
+# Local models
+accent-model/
+faster-whisper/
+pretrained_models/
+
+accent-model/
+faster-whisper/
+pretrained_models/
+
+.venv/
+logs/
+sample_logs/
+work/
+__pycache__/
+
+# Large media
+*.mp4
+*.wav
+*.mp3
+
+# Generated outputs
+work/
+sample_logs/
+
+# VS Code
+.vscode/
+
+# Environment
+.env
